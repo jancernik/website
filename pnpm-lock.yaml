@@ -12,8 +12,8 @@ importers:
         specifier: ^4.3.5
         version: 4.3.5(vite@8.3.8(@types/node@26.6.10)(jiti@2.7.0))
       '@tsparticles/confetti':
-        specifier: ^4.5.4
-        version: 4.5.4
+        specifier: ^4.6.0
+        version: 4.6.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -21,11 +21,11 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       react-router:
-        specifier: ^8.5.1
-        version: 8.5.1(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^8.5.3
+        version: 8.5.3(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       sharp:
-        specifier: ^0.35.5
-        version: 0.35.5(@types/node@26.6.10)
+        specifier: ^0.35.6
+        version: 0.35.6(@types/node@26.6.10)
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -232,160 +232,160 @@ packages:
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
     engines: {node: '>=18'}
 
-  '@img/sharp-darwin-arm64@0.35.5':
-    resolution: {integrity: sha512-QRUlFQ0WxvdWyqqG/WtI3iupfD5rBzmCHXSdPsY91sAtVtTo7Q4cb6zOccZ3gqEqkr0f1As1ehLqmEpDsRf+lg==}
+  '@img/sharp-darwin-arm64@0.35.6':
+    resolution: {integrity: sha512-KYADSb7k/uEBsH4qROTt7d3Kyw/6EhJ7U3cfAnS3lNLahelMWpLkCNkkYQEcC0fvo2B5v4zbRS+iNvcARKS57A==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [darwin]
 
-  '@img/sharp-darwin-x64@0.35.5':
-    resolution: {integrity: sha512-+BR255RhDlpygUpOc/Jdt1nT6DQ3XG/ERo5wbcdOf5Q320dKtPCKPLR1LJs9VGXRaMa8l1uUa0tkCNOXiAxZUw==}
+  '@img/sharp-darwin-x64@0.35.6':
+    resolution: {integrity: sha512-JmPryNzWaIMVgJp0wtGH9Cnzg2y9iZBCh0ZpydpjX81GrrJ6TV5fdZ2iqY/41dzXZNi7zUfNCrOEO/gyxb9WzA==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [darwin]
 
-  '@img/sharp-freebsd-wasm32@0.35.5':
-    resolution: {integrity: sha512-Y/z91nEZ4uIBX5X3nfTovjU9lHNKFYbL2lpHCLVNmXQK03VIZvXBBt0KxbPGp2SdGSF+2mQU4e+hQaWOt86iAw==}
+  '@img/sharp-freebsd-wasm32@0.35.6':
+    resolution: {integrity: sha512-LJKJXPzEEodPm/sxojGM3Hyw+ZRLEyiGWb7kbFSKp45Myu5z6Nz8AtXvPxRPYLqrovf57fVx2vMJjp8QpyK1kw==}
     engines: {node: '>=20.9.0'}
     os: [freebsd]
 
-  '@img/sharp-libvips-darwin-arm64@1.3.4':
-    resolution: {integrity: sha512-5R89nBYiRdUlSWJxPhO+GVtaXzXSxKnRu/xqMn3KTA3L9EB9Oy/P+Nn2f2vlhPuUdy/Zusb2DarbyTpGCfEDuw==}
+  '@img/sharp-libvips-darwin-arm64@1.3.5':
+    resolution: {integrity: sha512-MJiGpG6czDeMzK6UdnrrCLYJEouGtLtsqiZZK8MOk0i+GPuKQ+lcpt7Hdi28h5Q0PLGpgTSm1AdWtAxSn6CD+A==}
     cpu: [arm64]
     os: [darwin]
 
-  '@img/sharp-libvips-darwin-x64@1.3.4':
-    resolution: {integrity: sha512-iR2OKH80yi0U+dUplyh3/xdpFvps6YkCwsXenIJxqxR1v9o+xtKTGbS9H7cps+2Vxjc8B1j96p75NmTGjIhtpQ==}
+  '@img/sharp-libvips-darwin-x64@1.3.5':
+    resolution: {integrity: sha512-jFJxbGYWkY2heVwjNBMGq0C3p/iXO185mnTXXHmMsSU++/gUJRKRaeyEkNXAMq4/G5S+0wgI9cgJi6uPI+N1xw==}
     cpu: [x64]
     os: [darwin]
 
-  '@img/sharp-libvips-linux-arm64@1.3.4':
-    resolution: {integrity: sha512-Y3dgX/6lE2QhQb+Gxy0WZxfg9MEm/JBjamZpS2IklP7xIQoKN4hzAm7KcMVGtaVDt3neE9OKBC7vAfonA/Lr1A==}
+  '@img/sharp-libvips-linux-arm64@1.3.5':
+    resolution: {integrity: sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-libvips-linux-arm@1.3.4':
-    resolution: {integrity: sha512-LmRtTsOHuvM2+wlO2Db37dx5MiZhB0FvSunciw48YjdOkZz9KAiRbm8ujeMOA1INqmei5NapFxYEK1D1ZSidmw==}
+  '@img/sharp-libvips-linux-arm@1.3.5':
+    resolution: {integrity: sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ==}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-libvips-linux-ppc64@1.3.4':
-    resolution: {integrity: sha512-Le6boB8Tai0Nis+gIxIpKx68UDVVIqdR8Tin5Yf1z2LJJQLDJvCDRqRu+jC2qCoD+eIomonmOwB4smBRxfVpYQ==}
+  '@img/sharp-libvips-linux-ppc64@1.3.5':
+    resolution: {integrity: sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-libvips-linux-riscv64@1.3.4':
-    resolution: {integrity: sha512-aHkkIEHPRdQEegJN20MLmGtxYD9R2wQr3Cwpddnu5+YKMt6Uzax7S9h5gpZTo8wyrGuZSlfQ63OevL5mTyOC7Q==}
+  '@img/sharp-libvips-linux-riscv64@1.3.5':
+    resolution: {integrity: sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-libvips-linux-s390x@1.3.4':
-    resolution: {integrity: sha512-ra/mB6MikESDUO7Yg+Mi95bFBb9GsObURuhnOv3OqknjGe9sZrG8tCe9q0xSIGrtLgvgw0gKnFWcK4blSgQOuQ==}
+  '@img/sharp-libvips-linux-s390x@1.3.5':
+    resolution: {integrity: sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-libvips-linux-x64@1.3.4':
-    resolution: {integrity: sha512-GJ//SSXbnwSDes02umB3nDJLFcQzw8a18V8fyhqr6tV515tOEMdImjjxj1AoafMRz56F3PHgftnj1QEKSU1zkw==}
+  '@img/sharp-libvips-linux-x64@1.3.5':
+    resolution: {integrity: sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-libvips-linuxmusl-arm64@1.3.4':
-    resolution: {integrity: sha512-hvulFwtjUcagsis6BBxHwGFwWoNZjgYmULGVrZcyfNbjA8hKILbRxGg15/7w5HDyXHXUos/j6baAWqnCyQ2DWA==}
+  '@img/sharp-libvips-linuxmusl-arm64@1.3.5':
+    resolution: {integrity: sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@img/sharp-libvips-linuxmusl-x64@1.3.4':
-    resolution: {integrity: sha512-6zXKeE/p39I1AmA3cJG35eyBGNqNddLnUXjhwBnsGjFPWqf5VKkDBEqaEkPDoTEtkxwi2vv8Tcr2mDyP4So7Fg==}
+  '@img/sharp-libvips-linuxmusl-x64@1.3.5':
+    resolution: {integrity: sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@img/sharp-linux-arm64@0.35.5':
-    resolution: {integrity: sha512-LYVx5JTsOM2CBzmxreh+nl64/3H6Xb09iSLknqH47z2T2DFFxDeFLP5y4dJwe6H7uGQlHPyEEtIqyo3DYsRwdQ==}
+  '@img/sharp-linux-arm64@0.35.6':
+    resolution: {integrity: sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-linux-arm@0.35.5':
-    resolution: {integrity: sha512-LEaXK2WdXVK5ykcw0buWyPMsmLLL2vpHLD6yrNSW+JGEL3BZPA4tpKN6iaMc4AxTTAoaX/sU1rOL51lcIz48ZQ==}
+  '@img/sharp-linux-arm@0.35.6':
+    resolution: {integrity: sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw==}
     engines: {node: '>=20.9.0'}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-linux-ppc64@0.35.5':
-    resolution: {integrity: sha512-QVxAAq8evVRI9ia2vqgwrmWucn5Dfv+JdWzj75pD8omHLPSP7f8p20O8jxzjCcuCEQEOtYOZUmX1hkiZ0kdevA==}
+  '@img/sharp-linux-ppc64@0.35.6':
+    resolution: {integrity: sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ==}
     engines: {node: '>=20.9.0'}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-linux-riscv64@0.35.5':
-    resolution: {integrity: sha512-LtdreXguaavKODPIfzJ4kffx7UNt1omwtK0rch4EBbbSTXPnxWmYSayXdLJw0fJzQ97kHt1gL/yh4tvU+nCyRQ==}
+  '@img/sharp-linux-riscv64@0.35.6':
+    resolution: {integrity: sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g==}
     engines: {node: '>=20.9.0'}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-linux-s390x@0.35.5':
-    resolution: {integrity: sha512-UZasTOFiYzotTsGOCu42BfUzP6Tu6Do/947iRm1RsLKvlllxwGcn4RN27LibGWceix4Y+Pmw3jsnTcCQIgWjqA==}
+  '@img/sharp-linux-s390x@0.35.6':
+    resolution: {integrity: sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ==}
     engines: {node: '>=20.9.0'}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-linux-x64@0.35.5':
-    resolution: {integrity: sha512-SxFtLTeJInhAA9Q836kux2vZNeOBQEx658qvbboZScr0wIARym3IcGmW7KpVD5sbVg0Ojy+udFQdayYIZyoNog==}
+  '@img/sharp-linux-x64@0.35.6':
+    resolution: {integrity: sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@img/sharp-linuxmusl-arm64@0.35.5':
-    resolution: {integrity: sha512-9HbMclmI1zlNkFRs3z9/eBtDjfD0sGlrX1z6b1qwmiFY5ElDLh4BC0LPBdVp7z1DXFiKlIcznf+ZlsuZzLxQqg==}
+  '@img/sharp-linuxmusl-arm64@0.35.6':
+    resolution: {integrity: sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@img/sharp-linuxmusl-x64@0.35.5':
-    resolution: {integrity: sha512-4KOphqB035HrVdqLZfCgMzzERrQkkzOwRhl4OAkRO1YCldbaFjySXMaK534Mo0V+LndnlJk+sbUyLeU0ULyD1A==}
+  '@img/sharp-linuxmusl-x64@0.35.6':
+    resolution: {integrity: sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@img/sharp-wasm32@0.35.5':
-    resolution: {integrity: sha512-Ptsga1su4tQx+LLF1ECS9U6nz5kmrXKo6XVbtR48Ke3ZRxxgaWBu7IDtEe1quo8hiupwm6WFqxVlXaSf7IINGQ==}
+  '@img/sharp-wasm32@0.35.6':
+    resolution: {integrity: sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg==}
     engines: {node: '>=20.9.0'}
 
-  '@img/sharp-webcontainers-wasm32@0.35.5':
-    resolution: {integrity: sha512-hfhF/FmoQyTUkA0bIKFOtw536BQSeBMe6BF6QyWlrPxT754+TFLaZ7sKKTfvvM0yJgKgaYTwnFCIZ/GuDw5SUA==}
+  '@img/sharp-webcontainers-wasm32@0.35.6':
+    resolution: {integrity: sha512-N7Bw58M1wpNGLdW7i0PQ79Mrp9btFePJEee68kD1ucxBcMbEwbQHGrzClqDZ1S7eNDK5LuSqs661VwW9LilAlA==}
     engines: {node: '>=20.9.0'}
     cpu: [wasm32]
 
-  '@img/sharp-win32-arm64@0.35.5':
-    resolution: {integrity: sha512-X4t7g+7ZA5DKblCBEXGjUqqemj4vczING/5viFwAL8h4N3qYeyjwdCvRLHi4EdOUI+2Z7UFlp1VM+p/AuEtm6Q==}
+  '@img/sharp-win32-arm64@0.35.6':
+    resolution: {integrity: sha512-KpzGhqW+gri4DQI2qWNSWFluXyX6Ads+9I+zAvfTzBJGPV77M8fx7pNSrt/U9LiYpgQwLFxINl0QpKckYD5h3A==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [win32]
 
-  '@img/sharp-win32-ia32@0.35.5':
-    resolution: {integrity: sha512-5Zm82LoBc43nhwNybZlG7Y1KO//Zhsn306fQl29ZOuStHLGTo3BWL83q3cznX0poxSAMuYL1On/BHBxkBeKr6A==}
+  '@img/sharp-win32-ia32@0.35.6':
+    resolution: {integrity: sha512-c/6yly6sQDY0C4f95WJ798K6pkzVETMrxCoWeaZAS7G/GKdQAgJXZZ410KhTle0xsmVYn1APJgiuSERRIgX4FQ==}
     engines: {node: ^20.9.0}
     cpu: [ia32]
     os: [win32]
 
-  '@img/sharp-win32-x64@0.35.5':
-    resolution: {integrity: sha512-x76eH0vEiHlcMQu8Y8IenntaACtddpT6W0wmXtWrnKcnKI7ME5DdgqhAD6SEWOEl1v2zDvkZDhFA9KnURwpfqg==}
+  '@img/sharp-win32-x64@0.35.6':
+    resolution: {integrity: sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [win32]
@@ -628,153 +628,153 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tsparticles/animation-utils@4.5.4':
-    resolution: {integrity: sha512-eUrxtcEoiELK72SiCUiaTubb1fpkc66539ulziucaGWT706x+huov9D3PJtHYIxd+c2oQU5tQn7FXBC1/n1OBQ==}
+  '@tsparticles/animation-utils@4.6.0':
+    resolution: {integrity: sha512-yo3chIyskIvGpdqzKuRzy0Q1lNksqd0LzuPNsskI23DP0pQ+G06TiI3ooGRG6+q+vsIvy298OcVE9UDOVXzqZw==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/basic@4.5.4':
-    resolution: {integrity: sha512-PeM1n6vTx1g2p4HYK/Z0LlrQJ5Tlww9+wL5XXfqAtaWBMileI1ovP34CjVGQBvMEB8H6MXIYx1CK1GykvuZV9w==}
+  '@tsparticles/basic@4.6.0':
+    resolution: {integrity: sha512-3GBa7RSHOxvFIiHLHt+OwI1OuBh0PPr5RND7ncb68VbV9H0n87dK4pKZ+ggcpkelou0V2Ch+XPzOCSsoT/7fPg==}
 
-  '@tsparticles/canvas-utils@4.5.4':
-    resolution: {integrity: sha512-D/8n3nim9JKCVebiqL8vwK1CxULphVlpd6TUw+KEuw4QwarhbbqZTCoqckO7ib3uj77awJZOb9q0p7nWY8L+4g==}
+  '@tsparticles/canvas-utils@4.6.0':
+    resolution: {integrity: sha512-ocS7EG+itvs9GUpdUgd0dCFR7I2pzQXCWkxXYis1MeyBQ9WZArdtqLF8uiMtXOWXvvVKcfmDkPRT/7n+5hwvPg==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/confetti@4.5.4':
-    resolution: {integrity: sha512-pWtR83ZWHRuGihEYzlfvwSw3xG3gZ5Z5P9sjAR8L79NCS5O38nl9eR279Jn8JE1RMcyWZh7sZvrLVgHdnOYmtw==}
+  '@tsparticles/confetti@4.6.0':
+    resolution: {integrity: sha512-3BStliK8cA+vig9xG5YnAyjk5YXnGe+cQcCs2N6wrJG5oOqyx269SGGIU0QNvvnEYcghuq88XtE1B53QvDxC5A==}
 
-  '@tsparticles/engine@4.5.4':
-    resolution: {integrity: sha512-dcb3Qe0bL8ayTDNLIvtDQroRR1g8UuJeMFboDNUhqYsbaJQajSUbNgKKIzbE7EqgcyzvUzlvGu+P80f4UuOrGQ==}
+  '@tsparticles/engine@4.6.0':
+    resolution: {integrity: sha512-/c1R4s9BqQLeYXMYh2q0fzk2jZxkv2SlqA713FDr40BmgJhy3/ECaKUJNi22GiMmFSXiAGPzGWwB93k5BibmKw==}
 
-  '@tsparticles/path-utils@4.5.4':
-    resolution: {integrity: sha512-Qa/beYmDLzrcRYZM0BAPiJMyH+Py6wlKl4iy74TSwY//9Jhjt6jje3F76QBd4qOaBkuChBD5Pb7i3IZDFKiB1w==}
+  '@tsparticles/path-utils@4.6.0':
+    resolution: {integrity: sha512-9gpyA05EbXzvPsFVO9MBV92Stf8Fqt3gN2GU4iW2e4eSjxuR1roqqEEypWMOBpPlu8tiscac3CEXwi2tctzt7A==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-blend@4.5.4':
-    resolution: {integrity: sha512-grjUAEjAx+TWNCkYHCVjz6CWI3LR5tF7kCgfZBr2VFTCl3QpRYoNz9o8E54Sjo31gbMl0HXEZQzPv9SYL6jsLQ==}
+  '@tsparticles/plugin-blend@4.6.0':
+    resolution: {integrity: sha512-no1EBayoglSzd2+/t5+epV1Y4YYvPyxdXiNtXcO5QBImeyeQZbnxBQTxZcQFMZpwPXyHq9pn8g4k53AGsi93Iw==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-emitters@4.5.4':
-    resolution: {integrity: sha512-TGcsMFKWvQGL4fgp4c0/QDhx0AWPwPIy8muWuC+ZLoQnF5GaNLw3uN/Dfdt8rUE9Hxm1ubbpFXczw+tid6O2rg==}
+  '@tsparticles/plugin-emitters@4.6.0':
+    resolution: {integrity: sha512-QMILyAQK3GbJV5wafDsKv4oWK7/KG59r1ayZ35bpYyoC6qNMkf6Wp0VOjD2LnB0sS0YGnmFFRQ6iVckvwsV+fQ==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
-      '@tsparticles/plugin-interactivity': 4.5.4
+      '@tsparticles/engine': 4.6.0
+      '@tsparticles/plugin-interactivity': 4.6.0
     peerDependenciesMeta:
       '@tsparticles/plugin-interactivity':
         optional: true
 
-  '@tsparticles/plugin-hex-color@4.5.4':
-    resolution: {integrity: sha512-jySDMGAwNnXo9Y/OPfZrFG+eyyJ9knEHq9O9D3VgvV6CqnVJi22G/H65ifzu6GRZQraWyayToUYjxnFWrMvHPw==}
+  '@tsparticles/plugin-hex-color@4.6.0':
+    resolution: {integrity: sha512-hZ+Xgvylmx10TKjkcSjxpvTL9+BL7a4WFqxM2/WnvS+AnVjCRXjwgdM5+Jq/1T+LgICV9EDxjLk+UywInqy1ew==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-hsl-color@4.5.4':
-    resolution: {integrity: sha512-XEKuzgQhnzaauYccNiyfW1xLQ9SwgPeBPfPFrdtVc2IQeaaVTC5tmEDfTHSn7qgkU5n275E9xT091pKDoCXw0Q==}
+  '@tsparticles/plugin-hsl-color@4.6.0':
+    resolution: {integrity: sha512-IiGxj9M4jF5IiO2uBrk9Opekperwb//4ziO6g/eHHzNnUDbFygMiJaKEXgY90arJ6EV5HL3j811o7euPXF8Pew==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-motion@4.5.4':
-    resolution: {integrity: sha512-jZWx7LlA6yLORySCt/QghxYFvU0spOxho5xi9ROnwf2R/ZwNG1h21ZAmwSo9dsEyU3KvPCyCRS4RNs0ksEXzxQ==}
+  '@tsparticles/plugin-motion@4.6.0':
+    resolution: {integrity: sha512-pdYY/ZapR078XQh622U4ry3s76RWRZnHhfD4xsS2/6OpaKnM9kiBUgsylP7s0b+069fgAygGN6hh0MU7jRlDQw==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-move@4.5.4':
-    resolution: {integrity: sha512-dMC6mCcXNE0ZDfA6V3UeNWbiWMwfvXOfj6In+Ts0brwctS2Ysw/If98gY8KdmS9sPhFzGnHiCxfXhAy5fxD2mw==}
+  '@tsparticles/plugin-move@4.6.0':
+    resolution: {integrity: sha512-BRWwHcQfVlEnPgXa3tBwi8YmcdN/u6PC1vJxP9y7Kiginm1ojR5Ye8ypHomFB17ZpU4qUpG8CnAurxXDz2rTTA==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-rgb-color@4.5.4':
-    resolution: {integrity: sha512-3/5XWzzTnwhY1x0HOdUrURAfB1GtptUabvKpD6W8lXgNDmkOv8OKETB6A71AuKUbc5UfPL0QeqFy5/d04Ieorw==}
+  '@tsparticles/plugin-rgb-color@4.6.0':
+    resolution: {integrity: sha512-iHTXdUl6IcVvSD8A++JLBI0gDEAbd/00hyNuGSfRsXYDylsol1imTEcufYt+XxoFx87PEVgLE9/loAC8c7nZjg==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-cards@4.5.4':
-    resolution: {integrity: sha512-VTwpxkpfWhifM/S+lSAzLMPFPrJYrSaY08LEeplG8eYGyPXBKTHlBFZmpVqxMuGucjoYm/eoA6mI6J6LKg+FJA==}
+  '@tsparticles/shape-cards@4.6.0':
+    resolution: {integrity: sha512-eD0bZ/Fm4dEvNiAoUz9q2aL9vud1IYfLDsULJw0z5joja32GU8MYagtJGUEHye9nXBr63SHZzJ0JaeKWm0UKEw==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-circle@4.5.4':
-    resolution: {integrity: sha512-/gQh39yRgJcGEeopVSgh3De1Vi67MOQcejXamw2Eo0EmrY9gyZZ+KJPro/qdgPraW4CWgmJjBkDnRBkuRmq7PA==}
+  '@tsparticles/shape-circle@4.6.0':
+    resolution: {integrity: sha512-L4jnc9PD+1wxjhgSLYadqu4Zw9PgPIpt+BVrj2Av85uhHvHLm0Fkm8Qq2Y4pzXghvFN29ls/9Mn0lpjN9JZ+gw==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-emoji@4.5.4':
-    resolution: {integrity: sha512-MhjImjht6V1neWTRzyJhrNpmp2Ow3dcdGjgEsBn9dLaaSDM0Gh4yduvDLTUpH+mRUMQoxUaZgyz00ny9X9DujQ==}
+  '@tsparticles/shape-emoji@4.6.0':
+    resolution: {integrity: sha512-zR1I5PqN18oxr0VWG8+n4xYQY3ZIV/ZTzlSHEkBeW7qy7e4Aos2yybWubUeY2KFREy5VvFwmMimfuoRf812zNA==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-heart@4.5.4':
-    resolution: {integrity: sha512-/DirUPCML9ypKzsEKWlwF0FViBc2Nas97ydgMZQUbfVej2bPEeJ6FfQ7aOkYNtS0sfWsAUWqW9NcfydeLJCylA==}
+  '@tsparticles/shape-heart@4.6.0':
+    resolution: {integrity: sha512-37l7+pp6BuIUKQvP6Gq3AEzsgh6dJ0CukyaNwzk/qf4EjsmjWSwevxwjQkJ3wnhjrNxET/TX9ohaS4va7flWSg==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-image@4.5.4':
-    resolution: {integrity: sha512-/vuoRhJjnKUdAn1kLqTTlRgGX5iA9OncVvhZsy4G5b55UFJlwNqOIrCr0SdWUhBOQq5g7zwoWuoU8mD8/NThpQ==}
+  '@tsparticles/shape-image@4.6.0':
+    resolution: {integrity: sha512-ebbZWp6/Uy9ti5tYHKXaGnDeANrwx3p27Fq2Clk/B2eA86s74XSGkvWIhhV28gvCaaA4nCjKLNFkOD29/x/U3w==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-polygon@4.5.4':
-    resolution: {integrity: sha512-nT2ywVK01JzcASl60w25UEdPg1fIaQmRC5mGwp0ZO//9yReFG4fNUWudzX/04H/V8Ly9oZUPyocy6AryqlY4Zw==}
+  '@tsparticles/shape-polygon@4.6.0':
+    resolution: {integrity: sha512-MKfbfDuM57PJXVg2KAdKYdL69UT69n+k6wp74+tLMZ1MCMDL4zl1Ya5SxPP7s0IoYgMgw7nUFunZd8FjIVlY/Q==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-square@4.5.4':
-    resolution: {integrity: sha512-g2kBWdPFrsOQmNpGj7ZwJrDz4VAuaNIbxjNjCSyk2FjPMHil0GfNghkSQEVWZDji56GXTBAevTrGz+FSFa+Yeg==}
+  '@tsparticles/shape-square@4.6.0':
+    resolution: {integrity: sha512-B+ZPrrFUIgxCZLHBE7Vf62UrfGKq5s+QtbBmUJ2LU7Pwonij54yQMcR3ElFc/5gSTh+zXy9zYQ9Pz3bTvdg/NQ==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-star@4.5.4':
-    resolution: {integrity: sha512-b/nwqBZcytou0J0eZ+Z1uoF+aQEwpBkql6in459HjHkO4sS5EVV6+3RtB5y7m+IVen8ZL9yceEyjba5UntwdLg==}
+  '@tsparticles/shape-star@4.6.0':
+    resolution: {integrity: sha512-qHTvkpn3w7PPvSACi4RI8hChUSrdqlp+7g6qYLaYlMUv3bVh0wCKXlSpO1/gtnrpT4APYwYrYAFJHlGO/IELXg==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-life@4.5.4':
-    resolution: {integrity: sha512-S5vTbS8hdsY5cdivsBnjBt7lrSvre1Mxw0mpLVPWCdRFUXS85FRsBQLYym0LMe2QqLk+rQ9EKDDPo5I8D2RhIA==}
+  '@tsparticles/updater-life@4.6.0':
+    resolution: {integrity: sha512-IGjlZrZD6oaioDjycu/UsR5GL0P0i5Wh4OAkak0umSGvT7rFoc/oGJuqKOgKz+tulRAPJuyi3gmxrjr5MEoTbA==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-opacity@4.5.4':
-    resolution: {integrity: sha512-UXWNvw/FyWta5/1iAn+lJieGp5o9r12KeTMwfgsCmwWNxVfPHBA7OI7+DoUpKYkGVcAGF8+rhUf7W7cT2aFKxA==}
+  '@tsparticles/updater-opacity@4.6.0':
+    resolution: {integrity: sha512-s/ytCzYDGJ1XfN8YpEw8HL4rYfK9QtEfGkR/ZU0pZdZNLHsNkRBF6T6OIi7F4JpGfWfidjkackp/reA3YclsMA==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-out-modes@4.5.4':
-    resolution: {integrity: sha512-dFj/308kHDd3uVpHRczv3WkFd14oggKpBksXMTtwBuf/9whx+gdyWFmwSSEpzjmytch4wNI0K83nsG/yiabfEg==}
+  '@tsparticles/updater-out-modes@4.6.0':
+    resolution: {integrity: sha512-boiwGigyDhpyZa6jBWWv0LZ686aZG61osgOX2WpuPYIIE9s8THvUEUTbj5BpEzbMk7MKgTcrBnQ1jnbq+5d0Kg==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-paint@4.5.4':
-    resolution: {integrity: sha512-zh9Ofpiyv52pFQkyLsVyQGFiTpIxowxyTkxEbft03ItgcJyvW/x5zczZqrfL9afnMYQoKY3PddlhHQzJ2lImdw==}
+  '@tsparticles/updater-paint@4.6.0':
+    resolution: {integrity: sha512-NfKrVhABq1vSEPlpIPe02q5M+JJ2GzOqOKdFgyuVfAhAKcoh3KdgwwhBdVaK13AkMXjO6Q4/93UWTV8wvKHrgA==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-roll@4.5.4':
-    resolution: {integrity: sha512-fZEAhXZMLj+hLjAvNo6XXFBFbAXgRLAo66iJ8y4BzNJZxRrD9YPctm0jNadb/JNsL+bMowDQxR4EAayy9ms1og==}
+  '@tsparticles/updater-roll@4.6.0':
+    resolution: {integrity: sha512-Bh8j8WgCIjHN7aWSrltV9qeB/F2VB6xWQh1vYDyfMMuP+hsUwwuhtR+pijYTrjwzKv9ikiQ1r1klxKZGb3M/Mg==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-rotate@4.5.4':
-    resolution: {integrity: sha512-5qox6DYD5PaTrXO8oq6o9X8QDZ0L3tKrFBSXxvHYn9PKZt66HLbRB0nfw3zoMR0V9vbuz/BqZYiMcqIYD7qLXw==}
+  '@tsparticles/updater-rotate@4.6.0':
+    resolution: {integrity: sha512-xn7+vq2oOJWBRl9WUhkBmAsRV4bCpRgWZXF0Oi1UDzR/wYqtLk4Ys7uabpkopBAUe1zHzRNBFkrCfxw+7vn3Og==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-size@4.5.4':
-    resolution: {integrity: sha512-8368SqG9BrREhJVknhuKQVl1sdP3kbYQ9C8aoUwZTCL7mCUmJchTuV6ARbufdzr/oihUB32RXrEkZPIKZM/+qg==}
+  '@tsparticles/updater-size@4.6.0':
+    resolution: {integrity: sha512-Irm8n2T/hOO/BqUTyIP8FBanZ4H38en3L1Toj7vdTDq67Q2C1W7r46G4oWi8qFTo6tyzMToWj+9idZ+xtL+K8Q==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-tilt@4.5.4':
-    resolution: {integrity: sha512-+VcY9lXlWY/jMItE4IfL8oy17HbRD/IPW6LxF0CHS2x2QWe7G53JtRJpJlbySGgVYssrZ5986bSznzLBQdeUmA==}
+  '@tsparticles/updater-tilt@4.6.0':
+    resolution: {integrity: sha512-lhH/GwmO77A4F6uuGI6HTR9/IBZBTboU8xYOFypSqc5tT1UAPMF42b6Tmn4NVz/yLiKR3AEWD6AzB+xXDqs5Ng==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-wobble@4.5.4':
-    resolution: {integrity: sha512-ifrtBPvwFWmuCQ7vlPHA3okTnL+mAGPkr9yde+UEkwjFHHI/2ilx0yfZIZFzW0Jyc5WsZm7IWRE1sEqLxMrguw==}
+  '@tsparticles/updater-wobble@4.6.0':
+    resolution: {integrity: sha512-qldViLI18i6zfpHLcIK3SDAoyOqMMsJ+SNs2wKnCON/aBvTyUYaqQ9ZDIG+068MSd2EC1sBg5MkSYabT9rTj4A==}
     peerDependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
   '@tybys/wasm-util@0.10.4':
     resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
@@ -1861,8 +1861,8 @@ packages:
   react-is@16.13.1:
     resolution: {integrity: sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==}
 
-  react-router@8.5.1:
-    resolution: {integrity: sha512-5u1eQ46QjuXjNfEnLwzrnou1Bm5dquO3xjVYkkMYCudtkicD2AQHtx+fvXzPATtPJx8TW6DR1x1TDRqsfHyZBw==}
+  react-router@8.5.3:
+    resolution: {integrity: sha512-oPYDMFH4CFeJ8n2dKvKHPAByYQhEikuvUf6OruNMuxgrq2hvZn7jz0cO/IdFW//EH1a/Vcwi84v405B2Q/gxTw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@types/react': '>=19.2.0'
@@ -1917,9 +1917,8 @@ packages:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
     hasBin: true
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
-    engines: {node: '>=10'}
+  semver@6.3.2:
+    resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==}
     hasBin: true
 
   semver@7.8.6:
@@ -1939,8 +1938,8 @@ packages:
     resolution: {integrity: sha512-RJRdvCo6IAnPdsvP/7m6bsQqNnn1FCBX5ZNtFL98MmFF/4xAIJTIg1YbHW5DC2W5SKZanrC6i4HsJqlajw/dZw==}
     engines: {node: '>= 0.4'}
 
-  sharp@0.35.5:
-    resolution: {integrity: sha512-Ywn4OnzGukp7CDMrp08RQ50YKmuwG47brZgIVPTvBaaAfQlRlygrRqSrxdCiL9M+LlzLBiJ68IR1QqvzHyjC7g==}
+  sharp@0.35.6:
+    resolution: {integrity: sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==}
     engines: {node: '>=20.9.0'}
     peerDependencies:
       '@types/node': '*'
@@ -2030,9 +2029,6 @@ packages:
     engines: {node: '>=18.12'}
     peerDependencies:
       typescript: '>=4.8.4'
-
-  tslib@2.8.1:
-    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
@@ -2200,7 +2196,7 @@ snapshots:
       debug: 4.4.3
       gensync: 1.0.0-beta.2
       json5: 2.2.3
-      semver: 6.3.1
+      semver: 6.3.2
     transitivePeerDependencies:
       - supports-color
 
@@ -2218,7 +2214,7 @@ snapshots:
       '@babel/helper-validator-option': 7.27.1
       browserslist: 4.28.2
       lru-cache: 5.1.1
-      semver: 6.3.1
+      semver: 6.3.2
 
   '@babel/helper-globals@7.28.0': {}
 
@@ -2296,7 +2292,7 @@ snapshots:
 
   '@emnapi/runtime@1.11.3':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@emnapi/runtime@2.0.0-beta.2':
@@ -2361,108 +2357,108 @@ snapshots:
 
   '@img/colour@1.1.0': {}
 
-  '@img/sharp-darwin-arm64@0.35.5':
+  '@img/sharp-darwin-arm64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-darwin-arm64': 1.3.4
+      '@img/sharp-libvips-darwin-arm64': 1.3.5
     optional: true
 
-  '@img/sharp-darwin-x64@0.35.5':
+  '@img/sharp-darwin-x64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-darwin-x64': 1.3.4
+      '@img/sharp-libvips-darwin-x64': 1.3.5
     optional: true
 
-  '@img/sharp-freebsd-wasm32@0.35.5':
+  '@img/sharp-freebsd-wasm32@0.35.6':
     dependencies:
-      '@img/sharp-wasm32': 0.35.5
+      '@img/sharp-wasm32': 0.35.6
     optional: true
 
-  '@img/sharp-libvips-darwin-arm64@1.3.4':
+  '@img/sharp-libvips-darwin-arm64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-darwin-x64@1.3.4':
+  '@img/sharp-libvips-darwin-x64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linux-arm64@1.3.4':
+  '@img/sharp-libvips-linux-arm64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linux-arm@1.3.4':
+  '@img/sharp-libvips-linux-arm@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linux-ppc64@1.3.4':
+  '@img/sharp-libvips-linux-ppc64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linux-riscv64@1.3.4':
+  '@img/sharp-libvips-linux-riscv64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linux-s390x@1.3.4':
+  '@img/sharp-libvips-linux-s390x@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linux-x64@1.3.4':
+  '@img/sharp-libvips-linux-x64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linuxmusl-arm64@1.3.4':
+  '@img/sharp-libvips-linuxmusl-arm64@1.3.5':
     optional: true
 
-  '@img/sharp-libvips-linuxmusl-x64@1.3.4':
+  '@img/sharp-libvips-linuxmusl-x64@1.3.5':
     optional: true
 
-  '@img/sharp-linux-arm64@0.35.5':
+  '@img/sharp-linux-arm64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linux-arm64': 1.3.4
+      '@img/sharp-libvips-linux-arm64': 1.3.5
     optional: true
 
-  '@img/sharp-linux-arm@0.35.5':
+  '@img/sharp-linux-arm@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linux-arm': 1.3.4
+      '@img/sharp-libvips-linux-arm': 1.3.5
     optional: true
 
-  '@img/sharp-linux-ppc64@0.35.5':
+  '@img/sharp-linux-ppc64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linux-ppc64': 1.3.4
+      '@img/sharp-libvips-linux-ppc64': 1.3.5
     optional: true
 
-  '@img/sharp-linux-riscv64@0.35.5':
+  '@img/sharp-linux-riscv64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linux-riscv64': 1.3.4
+      '@img/sharp-libvips-linux-riscv64': 1.3.5
     optional: true
 
-  '@img/sharp-linux-s390x@0.35.5':
+  '@img/sharp-linux-s390x@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linux-s390x': 1.3.4
+      '@img/sharp-libvips-linux-s390x': 1.3.5
     optional: true
 
-  '@img/sharp-linux-x64@0.35.5':
+  '@img/sharp-linux-x64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linux-x64': 1.3.4
+      '@img/sharp-libvips-linux-x64': 1.3.5
     optional: true
 
-  '@img/sharp-linuxmusl-arm64@0.35.5':
+  '@img/sharp-linuxmusl-arm64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linuxmusl-arm64': 1.3.4
+      '@img/sharp-libvips-linuxmusl-arm64': 1.3.5
     optional: true
 
-  '@img/sharp-linuxmusl-x64@0.35.5':
+  '@img/sharp-linuxmusl-x64@0.35.6':
     optionalDependencies:
-      '@img/sharp-libvips-linuxmusl-x64': 1.3.4
+      '@img/sharp-libvips-linuxmusl-x64': 1.3.5
     optional: true
 
-  '@img/sharp-wasm32@0.35.5':
+  '@img/sharp-wasm32@0.35.6':
     dependencies:
       '@emnapi/runtime': 1.11.3
     optional: true
 
-  '@img/sharp-webcontainers-wasm32@0.35.5':
+  '@img/sharp-webcontainers-wasm32@0.35.6':
     dependencies:
-      '@img/sharp-wasm32': 0.35.5
+      '@img/sharp-wasm32': 0.35.6
     optional: true
 
-  '@img/sharp-win32-arm64@0.35.5':
+  '@img/sharp-win32-arm64@0.35.6':
     optional: true
 
-  '@img/sharp-win32-ia32@0.35.5':
+  '@img/sharp-win32-ia32@0.35.6':
     optional: true
 
-  '@img/sharp-win32-x64@0.35.5':
+  '@img/sharp-win32-x64@0.35.6':
     optional: true
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
@@ -2627,156 +2623,156 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.3.8(@types/node@26.6.10)(jiti@2.7.0)
 
-  '@tsparticles/animation-utils@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/animation-utils@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/basic@4.5.4':
+  '@tsparticles/basic@4.6.0':
     dependencies:
-      '@tsparticles/engine': 4.5.4
-      '@tsparticles/plugin-blend': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/plugin-hex-color': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/plugin-hsl-color': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/plugin-move': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/plugin-rgb-color': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-circle': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-opacity': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-out-modes': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-paint': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-size': 4.5.4(@tsparticles/engine@4.5.4)
+      '@tsparticles/engine': 4.6.0
+      '@tsparticles/plugin-blend': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/plugin-hex-color': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/plugin-hsl-color': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/plugin-move': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/plugin-rgb-color': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-circle': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-opacity': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-out-modes': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-paint': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-size': 4.6.0(@tsparticles/engine@4.6.0)
 
-  '@tsparticles/canvas-utils@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/canvas-utils@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/confetti@4.5.4':
+  '@tsparticles/confetti@4.6.0':
     dependencies:
-      '@tsparticles/basic': 4.5.4
-      '@tsparticles/engine': 4.5.4
-      '@tsparticles/plugin-emitters': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/plugin-motion': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-cards': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-emoji': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-heart': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-image': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-polygon': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-square': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/shape-star': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-life': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-roll': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-rotate': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-tilt': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/updater-wobble': 4.5.4(@tsparticles/engine@4.5.4)
+      '@tsparticles/basic': 4.6.0
+      '@tsparticles/engine': 4.6.0
+      '@tsparticles/plugin-emitters': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/plugin-motion': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-cards': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-emoji': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-heart': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-image': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-polygon': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-square': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/shape-star': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-life': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-roll': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-rotate': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-tilt': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/updater-wobble': 4.6.0(@tsparticles/engine@4.6.0)
     transitivePeerDependencies:
       - '@tsparticles/plugin-interactivity'
 
-  '@tsparticles/engine@4.5.4': {}
+  '@tsparticles/engine@4.6.0': {}
 
-  '@tsparticles/path-utils@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/path-utils@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-blend@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-blend@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-emitters@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-emitters@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-hex-color@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-hex-color@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-hsl-color@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-hsl-color@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-motion@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-motion@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-move@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-move@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/plugin-rgb-color@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/plugin-rgb-color@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-cards@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-cards@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
-      '@tsparticles/path-utils': 4.5.4(@tsparticles/engine@4.5.4)
+      '@tsparticles/engine': 4.6.0
+      '@tsparticles/path-utils': 4.6.0(@tsparticles/engine@4.6.0)
 
-  '@tsparticles/shape-circle@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-circle@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-emoji@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-emoji@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/canvas-utils': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/canvas-utils': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-heart@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-heart@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-image@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-image@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-polygon@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-polygon@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-square@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-square@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/shape-star@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/shape-star@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-life@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-life@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-opacity@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-opacity@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/animation-utils': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/animation-utils': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-out-modes@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-out-modes@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-paint@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-paint@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-roll@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-roll@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-rotate@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-rotate@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/animation-utils': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/animation-utils': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-size@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-size@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/animation-utils': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/animation-utils': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-tilt@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-tilt@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/animation-utils': 4.5.4(@tsparticles/engine@4.5.4)
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/animation-utils': 4.6.0(@tsparticles/engine@4.6.0)
+      '@tsparticles/engine': 4.6.0
 
-  '@tsparticles/updater-wobble@4.5.4(@tsparticles/engine@4.5.4)':
+  '@tsparticles/updater-wobble@4.6.0(@tsparticles/engine@4.6.0)':
     dependencies:
-      '@tsparticles/engine': 4.5.4
+      '@tsparticles/engine': 4.6.0
 
   '@tybys/wasm-util@0.10.4':
     dependencies:
@@ -3898,7 +3894,7 @@ snapshots:
 
   react-is@16.13.1: {}
 
-  react-router@8.5.1(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@remix-run/route-pattern': 0.22.1
       cookie-es: 3.1.1
@@ -3981,7 +3977,7 @@ snapshots:
 
   semver@6.3.1: {}
 
-  semver@7.8.5: {}
+  semver@6.3.2: {}
 
   semver@7.8.6: {}
 
@@ -4007,37 +4003,37 @@ snapshots:
       es-errors: 1.3.0
       es-object-atoms: 1.1.1
 
-  sharp@0.35.5(@types/node@26.6.10):
+  sharp@0.35.6(@types/node@26.6.10):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
-      '@img/sharp-darwin-arm64': 0.35.5
-      '@img/sharp-darwin-x64': 0.35.5
-      '@img/sharp-freebsd-wasm32': 0.35.5
-      '@img/sharp-libvips-darwin-arm64': 1.3.4
-      '@img/sharp-libvips-darwin-x64': 1.3.4
-      '@img/sharp-libvips-linux-arm': 1.3.4
-      '@img/sharp-libvips-linux-arm64': 1.3.4
-      '@img/sharp-libvips-linux-ppc64': 1.3.4
-      '@img/sharp-libvips-linux-riscv64': 1.3.4
-      '@img/sharp-libvips-linux-s390x': 1.3.4
-      '@img/sharp-libvips-linux-x64': 1.3.4
-      '@img/sharp-libvips-linuxmusl-arm64': 1.3.4
-      '@img/sharp-libvips-linuxmusl-x64': 1.3.4
-      '@img/sharp-linux-arm': 0.35.5
-      '@img/sharp-linux-arm64': 0.35.5
-      '@img/sharp-linux-ppc64': 0.35.5
-      '@img/sharp-linux-riscv64': 0.35.5
-      '@img/sharp-linux-s390x': 0.35.5
-      '@img/sharp-linux-x64': 0.35.5
-      '@img/sharp-linuxmusl-arm64': 0.35.5
-      '@img/sharp-linuxmusl-x64': 0.35.5
-      '@img/sharp-webcontainers-wasm32': 0.35.5
-      '@img/sharp-win32-arm64': 0.35.5
-      '@img/sharp-win32-ia32': 0.35.5
-      '@img/sharp-win32-x64': 0.35.5
+      '@img/sharp-darwin-arm64': 0.35.6
+      '@img/sharp-darwin-x64': 0.35.6
+      '@img/sharp-freebsd-wasm32': 0.35.6
+      '@img/sharp-libvips-darwin-arm64': 1.3.5
+      '@img/sharp-libvips-darwin-x64': 1.3.5
+      '@img/sharp-libvips-linux-arm': 1.3.5
+      '@img/sharp-libvips-linux-arm64': 1.3.5
+      '@img/sharp-libvips-linux-ppc64': 1.3.5
+      '@img/sharp-libvips-linux-riscv64': 1.3.5
+      '@img/sharp-libvips-linux-s390x': 1.3.5
+      '@img/sharp-libvips-linux-x64': 1.3.5
+      '@img/sharp-libvips-linuxmusl-arm64': 1.3.5
+      '@img/sharp-libvips-linuxmusl-x64': 1.3.5
+      '@img/sharp-linux-arm': 0.35.6
+      '@img/sharp-linux-arm64': 0.35.6
+      '@img/sharp-linux-ppc64': 0.35.6
+      '@img/sharp-linux-riscv64': 0.35.6
+      '@img/sharp-linux-s390x': 0.35.6
+      '@img/sharp-linux-x64': 0.35.6
+      '@img/sharp-linuxmusl-arm64': 0.35.6
+      '@img/sharp-linuxmusl-x64': 0.35.6
+      '@img/sharp-webcontainers-wasm32': 0.35.6
+      '@img/sharp-win32-arm64': 0.35.6
+      '@img/sharp-win32-ia32': 0.35.6
+      '@img/sharp-win32-x64': 0.35.6
       '@types/node': 26.6.10
 
   shebang-command@2.0.0:
@@ -4147,9 +4143,6 @@ snapshots:
   ts-api-utils@2.5.0(typescript@7.0.2):
     dependencies:
       typescript: 7.0.2
-
-  tslib@2.8.1:
-    optional: true
 
   tslib@2.9.1:
     optional: true
